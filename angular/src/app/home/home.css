@@ -1,0 +1,32 @@
+:host {
+  display: block;
+  max-width: 40rem;
+}
+
+.phase {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+button {
+  min-width: 2.5rem;
+  padding: 0.35rem 0.6rem;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--button-bg);
+  color: var(--button-text);
+}
+
+h1,
+h2,
+strong {
+  color: var(--text);
+}
