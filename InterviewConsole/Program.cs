@@ -15,16 +15,37 @@
 }
 
 
+
+interface IPrinter
+{
+    void Print(string message);
+}
+
+class printer : IPrinter
+{
+    void IPrinter.Print(string message)
+    {
+        Console.WriteLine("Printing");
+    }
+}
+
+
 public class Program
 {
     public static void Main(string[] args)
     {
+
+        /*
         Customer customer = new Customer();
         Console.WriteLine($"Before UpdateScores: Score = {customer.Score}, Scores[0] = {customer.Scores[0]}");
 
         customer.UpdateScores();
 
         Console.WriteLine($"After UpdateScores: Score = {customer.Score}, Scores[0] = {customer.Scores[0]}");
+        */
+
+        dynamic printer = new printer();
+        printer.Print("Hello, World!");
     }
 }
 
